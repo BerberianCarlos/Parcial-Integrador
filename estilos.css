@@ -1,0 +1,199 @@
+.nav-container {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: brown;
+}
+nav ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav ul li a:hover {
+    color: black;
+}
+.FichaHeader {
+    margin-left: 20px;
+}
+.titulo-nombre{
+    text-align: center;
+   
+}
+ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+.datos{
+    background: aqua;
+    width: 200px;
+    display: inline-block;
+    justify-content: end;
+    margin: 5px;
+}
+
+.datos-personales {
+    display: flex;
+    justify-content: center;
+    background: gray;
+    padding: 20px;
+    border-radius: 8px;
+    width: 500px;
+    margin: 0 auto;
+}
+.boton {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 16px;
+    color: white;
+    background-color: blue;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+}
+.botones{
+    text-align: center;
+}
+.footer{
+    background-color: brown;
+    padding: 10px 0;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer-logo-uade {
+    width: 50px;
+    margin: 20px auto;
+    display: inline-block;
+
+}
+.footer-logo-github {
+    width: 50px;
+    margin: 20px auto;
+    display: inline-block;
+
+}
+form {
+    background: gray;
+    padding: 20px;
+    border-radius: 8px;
+    width: 350px;
+    margin: 0 auto;
+}
+.presentacion img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-left: 20px;
+}
+form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    border-radius: 4px;
+    border: none;
+    margin-bottom: 15px;
+}
+
+form button {
+    width: 100%;
+    background: #c41e3a;
+    padding: 10px;
+    border: none;
+    color: white;
+    border-radius: 5px;
+}
+
+.center-contact {
+    display: flex;
+    justify-content: center;
+}
+body.dark {
+    background: #0b0c12;
+    color: white;
+}
+
+body.light {
+    background: #f4f4f4;
+    color: #111;
+}
+
+body.light form {
+    background: #ffffff;
+    color: #111;
+}
+
+body.light input,
+body.light textarea {
+    background: #f9f9f9;
+    color: #000;
+    border: 1px solid #ccc;
+}
+
+body.light header {
+    background: #e8e8e8;
+}
+
+body.light nav ul li a {
+    color: #111;
+}
+
+
+body.light .theme-btn {
+    border-color: #111;
+    color: #111;
+}
+
+body.light .theme-btn:hover {
+    background: #111;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    form {
+        width: 90%;
+    }
+}
+
+@media (max-width: 900px) {
+    main {
+        width: 95%;
+    }
+
+    img {
+        width: 100%;
+        max-width: 350px;
+    }
+}
